@@ -45,6 +45,16 @@ Real inference tests require a model and are opt-in. GUI tests may require a Qt 
 
 ## Windows installer
 
+**[Download the latest Windows release](https://github.com/saadmk20/Darija-Transcriber/releases/latest)**
+
+[Version 0.1.0 release page](https://github.com/saadmk20/Darija-Transcriber/releases/tag/v0.1.0)
+
+Open the release page and download `DarijaTranscriptionStudio-Python-Setup-Compiled.exe` from **Assets**. Run the installer, then choose a model in the app's model manager. Model downloads require an internet connection.
+
+The installer is currently unsigned. Windows may show a SmartScreen warning. Verify the download source and consult the release notes for security guidance and the SHA-256 checksum.
+
+Browse [all releases](https://github.com/saadmk20/Darija-Transcriber/releases) for future versions.
+
 See [the private Python installer guide](docs/venv_installer.md) for preparing an offline payload and compiling with Inno Setup. Runtime binaries must be supplied separately. Review third-party redistribution licenses before publishing an installer.
 
 ## Project layout
