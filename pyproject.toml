@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darija-transcription-studio"
+version = "0.1.0"
+description = "Local-first desktop transcription for Moroccan Darija audio and video."
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = ["PySide6==6.12.1", "psutil==7.2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+legacy = ["torch==2.11.0", "torchaudio==2.11.0", "qwen-asr==0.0.6", "transformers==4.57.6", "huggingface_hub==0.36.2", "numpy==2.5.5", "soundfile==0.14.0"]
+
+[project.scripts]
+darija-transcriber = "app.main:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["assets/*.png", "assets/*.qss"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["smoke: real model inference", "gui: Qt GUI tests"]
