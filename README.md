@@ -12,6 +12,12 @@
 
 A local-first Windows desktop app for transcribing Moroccan Darija audio and video. The GGUF engines use llama.cpp. Media and transcripts remain on the user's machine. Model weights and external runtimes are not included in this repository.
 
+## Product demo
+
+[![Watch the Darija Transcription Studio demo](docs/assets/product-demo-preview.png)](docs/assets/product-demo.mp4)
+
+[Watch the 34-second demo](docs/assets/product-demo.mp4) with audio.
+
 ## Features
 
 - fihrIA 0.6B and 1.7B (Q4 and BF16) and MoulSot Q8 model presets with hardware recommendations
