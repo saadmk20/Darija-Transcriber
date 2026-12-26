@@ -14,9 +14,11 @@ A local-first Windows desktop app for transcribing Moroccan Darija audio and vid
 
 ## Product demo
 
-[![Watch the Darija Transcription Studio demo](docs/assets/product-demo-preview.png)](docs/assets/product-demo.mp4)
 
-[Watch the 34-second demo](docs/assets/product-demo.mp4) with audio.
+
+https://github.com/user-attachments/assets/e63f5f1b-1163-42f5-b8fd-ce2a63e239c1
+
+
 
 ## Features
 
